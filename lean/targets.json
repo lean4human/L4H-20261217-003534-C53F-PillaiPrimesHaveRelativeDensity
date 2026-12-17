@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003534-C53F-PillaiPrimesHaveRelativeDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "df064fd6028a31322a9d788d285c89a881508f0a4368c94cde96513eab3d46cc",
+      "source": {
+        "revision": "6e4326930f9b962eb1a990511d8ff6cc2722e11c",
+        "path": "README.md",
+        "sha256": "ca1e4863f0790cebe9669a3705beddeb23ef3d63a82ae891bc2fe161352273f0",
+        "authors": [
+          "Paul Erdős",
+          "G. E. Hardy",
+          "M. V. Subbarao"
+        ],
+        "locator": "Page 557, Section 3, Problem A, opening question on the existence of the limit relative to all primes.",
+        "prior_credit": "Hardy and Subbarao record the question from discussions with Paul Erdős. Theorem 2.1 proves infinitude. Problem A discusses possible values based on the Appendix table."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $P$ be the set of primes $p$ for which there is a positive integer $m$ with $p\\mid(m!+1)$ and $p\\not\\equiv 1\\pmod m$.\n\nDoes the following hold for some real number $c\\in\\mathbb R$?\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert P\\cap[1,x]\\rvert}{\\pi(x)}=c.\n$$",
+          "title": "Existence of the relative density of Pillai primes (Erdős Problem 1074)",
+          "value": "The real limit tests whether the proportion of Pillai primes among all primes converges."
+        },
+        "zh": {
+          "statement": "设 $P$ 为满足下述条件的素数 $p$ 的集合。存在正整数 $m$，使得 $p\\mid(m!+1)$ 且 $p\\not\\equiv 1\\pmod m$。\n\n是否存在实数 $c\\in\\mathbb R$，使得下列极限等于 $c$？\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert P\\cap[1,x]\\rvert}{\\pi(x)}=c.\n$$",
+          "title": "皮莱素数的相对密度是否存在（埃尔德什第 1074 题）",
+          "value": "此实数极限刻画皮莱素数在全体素数中所占比例是否收敛。"
+        }
+      }
+    }
+  }
 }
